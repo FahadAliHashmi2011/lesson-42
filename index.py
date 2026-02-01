@@ -19,4 +19,4 @@ def mark_bar_chart():
     plt.xlabel("Students")    
     plt.ylabel("Marks Obtained")
     plt.show()
-mark_bar_chart()
+mark_bar_chart() 
